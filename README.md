@@ -1,4 +1,4 @@
-# <img src="assets/model.svg"> 数学建模-记录仓库
+# 数学建模-记录仓库
 
 本仓库存放数学建模练习文件、比赛文件及相关知识点
 
@@ -15,11 +15,12 @@
     - 数学建模国赛 C 题 `CUMCM-C`
     - 大湾区金融数学建模竞赛 `GBA-FMM`
 - Models
-  - SPASSPRO 求解网站介绍 `SPASSPRO.md`
-  - 评价类模型
-    - 层次分析法(AHP)
-    - 优劣解距离法(TOPSIS)
-    - 熵权法
+  - 评价类模型 `Evaluation`
+    - 总述与代码使用说明 `README.md`
+    - 层次分析法(AHP)：`AHP.md` + `ahp.py`
+    - 优劣解距离法(TOPSIS)：`TOPSIS.md` + `topsis.py`
+    - 熵权法：`EntropyWeight.md` + `entropy_weight.py`
+    - 组合评价实战：`Combined.md` + `combined.py`
   - 优化类模型
     - 粒子群算法(PSO)
     - 贪心算法
@@ -31,16 +32,16 @@
   - 微分方程模型
     - Lotka-Volterra 竞争模型（待补充）
 
-## 🛠️ 更新说明（2026-07-16）
-
-1. 添加文件
-2. 后续会继续优化，并引入 uv 进行 python 环境管理
-
-> 上次更新时间：2026-01-03
-
 ## 注意事项
 
-本仓库还未进行环境管理，目前仅做简单的文件堆积
+本仓库使用 [uv](https://docs.astral.sh/uv/) 管理 Python 环境与依赖，配置见 `pyproject.toml`。
+
+使用 [Ruff](https://docs.astral.sh/ruff/) 做格式与静态检查：
+
+```bash
+uv run ruff check "Models/Evaluation"
+uv run ruff format --check "Models/Evaluation"
+```
 
 ## ✍️ 写在最后
 

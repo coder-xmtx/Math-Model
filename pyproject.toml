@@ -1,0 +1,39 @@
+[project]
+name = "math-model"
+version = "0.1.0"
+description = "Math Model"
+readme = "README.md"
+authors = [{ name = "coder-xmtx" }]
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+extend-exclude = ["Competition Questions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "RUF"]
+# RUF001-003 会误报中文全角标点（：（）)，中文注释与文档统一忽略
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = [
+    "ahp",
+    "combined",
+    "entropy_weight",
+    "indicators",
+    "topsis",
+]
